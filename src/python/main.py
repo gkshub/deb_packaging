@@ -1,3 +1,8 @@
+#!/usr/bin/env python3 
+
+# tells the system to look at the user's current environment (PATH) 
+# and find wherever python3 happens to be installed.
+
 from tkinter import *
 from tkinter import ttk
 root = Tk()

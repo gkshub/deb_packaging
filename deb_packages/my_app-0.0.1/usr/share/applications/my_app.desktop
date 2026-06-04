@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=application
+Version=1.0
+Name=my-app
+Path=/usr/bin
+Exec=my-app
+Icon=
+Terminal=false
+Categories=Languages;Python;

@@ -1,0 +1,5 @@
+Package: my-app
+Version: 0.0.1
+Architecture: all
+Maintainer: GK
+Description: Simple application using Tk.
